@@ -79,3 +79,13 @@ summary{cursor:pointer;min-height:44px;font-weight:600;color:var(--blue);display
 select{text-overflow:ellipsis}
 .home,.doors{grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.doors{grid-template-columns:1fr 1fr}}
 .btn.full{background:#1F5C57;border-color:#1F5C57;color:#fff}.btn.full[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.hfind{display:flex;flex-wrap:wrap;gap:10px;background:#fff;border-radius:14px;padding:14px}.hfind input{flex:3 1 260px;min-width:0}.hfind select{flex:2 1 180px;min-width:0}
+.crumb{font-size:15px;color:var(--mute);margin:0}.crumb a{display:inline-block;padding:4px 2px}
+.secs{direction:rtl;text-align:right;display:flex;flex-direction:column;gap:2px}.secs.side{max-height:70vh;overflow:auto;background:#fff;border-radius:12px;padding:6px;margin-top:6px}
+.secs summary,.secs a{display:flex!important;gap:10px;justify-content:space-between;align-items:center;padding:8px 12px;border-radius:8px;min-height:44px;text-decoration:none;color:var(--ink)}
+.secs summary{font-weight:600;cursor:pointer;list-style:none}.secs summary::-webkit-details-marker{display:none}.secs summary span::before{content:'▸';display:inline-block;transform:scaleX(-1);margin-inline-end:8px;color:var(--blue)}.secs details[open]>summary span::before{content:'▾';transform:none}
+.secs summary:hover,.secs a:hover{background:#DDE7EE}.secs i{font-style:normal;font-size:14px;color:var(--mute);flex:none}.secs small{display:block;color:var(--mute)}
+.kids{border-inline-start:3px solid var(--line);margin-inline-start:18px;padding-inline-start:6px}.kids .al{color:var(--blue);font-weight:600}.secs [aria-current]{background:var(--ink);color:#fff}.secs [aria-current] i,.secs [aria-current] small{color:#fff}.one{font-weight:600}
+.cat{background:#fff;border-radius:12px;padding:4px 16px}.cat .gl{padding:8px 0 14px}.cat .gl a{background:var(--bg,#EEF3F6)}.cat i{font-style:normal;color:var(--mute)}
+.stack{grid-template-columns:minmax(0,1fr)}.stack>*,.split>*,form>*{min-width:0;max-width:100%}select,input{max-width:100%}
+@media(max-width:780px){.secs.side{max-height:250px}}
