@@ -5,7 +5,7 @@ window.D=(k,v)=>{DB[k]=v};
 /* Z: ملفات مضغوطة (gzip ثم base64) تُفك في المتصفح */
 const ZP={},HOT=[];window.Z=(k,v)=>{ZP[k]=v};
 const unz=async b=>{const x=atob(b),u=new Uint8Array(x.length);for(let i=0;i<x.length;i++)u[i]=x.charCodeAt(i);return JSON.parse(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).text())};
-const load=k=>{if(DB[k]){return Promise.resolve(DB[k])}return WAIT[k]||(WAIT[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src='data/'+(k.startsWith('q/')?'q/'+B.f[k.slice(2)-1]:k)+'.js';const bad=()=>{delete WAIT[k];s.remove();no(new Error(k))};
+const load=k=>{if(DB[k]){return Promise.resolve(DB[k])}return WAIT[k]||(WAIT[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src='data/'+(k.startsWith('q/')?'q/'+B.f[k.slice(2)-1]:k)+'.js?v=2';const bad=()=>{delete WAIT[k];s.remove();no(new Error(k))};
  s.onload=async()=>{try{if(ZP[k]){DB[k]=await unz(ZP[k]);delete ZP[k]}
   if(/^[te]\//.test(k)){HOT.push(k);if(HOT.length>14){const o=HOT.shift();delete DB[o]}}delete WAIT[k];s.remove();ok(DB[k])}catch(e){bad()}};s.onerror=bad;document.head.append(s)}))};
 /* الحديث رقم عام متصل في كل الكتب: الكتاب ثم الرقم */
