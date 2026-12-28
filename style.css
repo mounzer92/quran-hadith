@@ -78,3 +78,4 @@ audio{height:48px;flex:1 1 260px;max-width:100%;min-width:0}
 summary{cursor:pointer;min-height:44px;font-weight:600;color:var(--blue);display:list-item;padding-top:8px}summary.btn{display:inline-flex}a.nm{text-decoration:underline}.lf .row{margin-bottom:4px}
 select{text-overflow:ellipsis}
 .home,.doors{grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.doors{grid-template-columns:1fr 1fr}}
+.btn.full{background:#1F5C57;border-color:#1F5C57;color:#fff}.btn.full[aria-pressed=true]{background:var(--red);border-color:var(--red)}
