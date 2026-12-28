@@ -89,3 +89,4 @@ select{text-overflow:ellipsis}
 .cat{background:#fff;border-radius:12px;padding:4px 16px}.cat .gl{padding:8px 0 14px}.cat .gl a{background:var(--bg,#EEF3F6)}.cat i{font-style:normal;color:var(--mute)}
 .stack{grid-template-columns:minmax(0,1fr)}.stack>*,.split>*,form>*{min-width:0;max-width:100%}select,input{max-width:100%}
 @media(max-width:780px){.secs.side{max-height:250px}}
+.weak{border:2px solid #A65B12;border-radius:14px;padding:16px;background:#FBF1E3}.weak h2,.weak>b{color:#7A3F08}.weak .gl{margin-top:12px}
