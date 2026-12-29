@@ -98,3 +98,14 @@ select{text-overflow:ellipsis}
 @media(max-width:780px){.ghero{grid-template-columns:minmax(0,1fr)}.ghero figure{order:-1}.ghero h1{font-size:30px}.hook{font-size:19px}.gread p{font-size:18px}.shk{max-height:330px}.bks{max-height:none;grid-template-columns:1fr 1fr}.gc{white-space:normal}}
 #grt{justify-content:center;text-align:center}
 #gam{margin:0;font-size:15px}#gam .btn{margin-top:8px}
+
+.gl em{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-style:normal}.gl u{text-decoration:none;font-size:14px;color:#33475C}.gl u:first-child{font-weight:600}
+#gok h3,#gw h3{margin:22px 0 10px;font-size:20px}#gok h3 small,#gw h3 small{font-weight:400;font-size:15px}
+.tlm{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:12px}.tlm .map{display:block;width:100%;height:auto;border-radius:12px}
+.tlc{display:flex;flex-wrap:wrap;gap:10px;align-content:center;align-items:center;min-height:250px}.tlc .tlt{flex:0 0 100%;font-size:26px;line-height:1.35}.tlc p{flex:0 0 100%;margin:0;font-size:19px}.tlc p.note{font-size:16px}
+.tlb{display:flex;gap:14px;align-items:center;margin-top:14px}.tlb input{flex:1;min-width:0;height:44px;accent-color:#C4572B}
+.tly{display:flex;gap:4px;margin:6px 0 10px}.tly button{min-height:44px;min-width:0;padding:0;border:0;border-radius:8px;background:#DCE8F5;color:var(--ink);font:inherit;cursor:pointer}.tly button[aria-pressed=true]{background:var(--sun);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chips button{min-height:44px;padding:4px 16px;border:2px solid #C3D0DB;border-radius:10px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}.chips button[aria-pressed=true]{background:#12243A;border-color:#12243A;color:#fff}#gq{width:100%}
+.wr summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;margin-top:12px}.wr .shk{max-height:none}
+.tll{stroke-dasharray:1;animation:tll .9s ease-out}@keyframes tll{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.tlo{animation:tlo .9s ease-out}@keyframes tlo{0%{opacity:0}60%{opacity:0}100%{opacity:1}}@media(prefers-reduced-motion:reduce){.tll,.tlo{animation:none}}
+@media(max-width:780px){.tlm{grid-template-columns:minmax(0,1fr)}.tlc{min-height:0}.tlc .tlt{font-size:22px}.tly{flex-wrap:wrap}}
