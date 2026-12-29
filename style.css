@@ -109,3 +109,4 @@ select{text-overflow:ellipsis}
 .wr summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;margin-top:12px}.wr .shk{max-height:none}
 .tll{stroke-dasharray:1;animation:tll .9s ease-out}@keyframes tll{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.tlo{animation:tlo .9s ease-out}@keyframes tlo{0%{opacity:0}60%{opacity:0}100%{opacity:1}}@media(prefers-reduced-motion:reduce){.tll,.tlo{animation:none}}
 @media(max-width:780px){.tlm{grid-template-columns:minmax(0,1fr)}.tlc{min-height:0}.tlc .tlt{font-size:22px}.tly{flex-wrap:wrap}}
+.shk button[aria-pressed=true]:hover{background:#12243A;color:#fff}
